@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d5c63">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>أستاذي — مدرس الإنجليزي الشخصي</title>
+<meta name="claude:search" content="تطبيق لتعلم اللغة الإنجليزية من الصفر للناطقين بالعربية، يبدأ باختبار تحديد مستوى تكيّفي حسب إطار CEFR. فيه دروس مفردات وقواعد مشروحة بالعربي، واستماع وقراءة وكتابة وتحدث، ومدرس ذكي للمحادثة، ومراجعة متباعدة للكلمات، ولوحة تقدّم. يشبه تطبيقات تعلم اللغات مثل دولينجو لكن بشرح عربي كامل.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="أستاذي">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f8f7,#0c1314);--card:light-dark(#ffffff,#152022);--ink:light-dark(#11201f,#e7efee);--mute:light-dark(#5b6b6a,#97a9a7);
+--line:light-dark(#e1e8e6,#243335);--brand:light-dark(#0d5c63,#4fc1c4);--brand2:light-dark(#e3f1f0,#173a3c);--acc:#ff7a59;--ok:light-dark(#1f8a4c,#52d08a);--bad:light-dark(#c9372c,#ff7d72);--okbg:light-dark(#e6f6ec,#123222);--badbg:light-dark(#fdecea,#3a1a18);--warn:light-dark(#a86400,#ffc066)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+.en{font-family:Inter,system-ui,sans-serif;unicode-bidi:isolate}
+svg:not(.ring){width:20px;height:20px;flex:none;vertical-align:-4px}
+button,input,textarea,select{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#app{max-width:760px;margin:0 auto;padding:16px 16px calc(96px + env(safe-area-inset-bottom));padding-top:calc(12px + env(safe-area-inset-top))}
+h1{font-size:clamp(26px,6vw,36px);line-height:1.15;margin:8px 0 6px}
+h2{font-size:21px;line-height:1.3;margin:22px 0 10px}
+h3{font-size:17px;margin:0 0 6px}
+p{margin:0 0 10px}
+.mute{color:var(--mute)}.small{font-size:14px}.tiny{font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:0 0 12px}
+.hero{background:var(--brand);color:#fff;border:0}
+:root .hero{--ink:#fff}
+.hero .mute{color:#d6efee}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.grow{flex:1}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:420px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 18px;border-radius:14px;border:0;background:var(--brand);color:#fff;font-weight:700;cursor:pointer;text-decoration:none}
+:root[data-theme=dark] .btn,.btn{color:light-dark(#fff,#062022)}
+.btn.sec{background:var(--brand2);color:var(--brand)}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--line)}
+.btn.acc{background:var(--acc);color:#2a0d05}
+.btn.block{width:100%}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn:focus-visible,.opt:focus-visible,.tile:focus-visible,.nav button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:99px;background:var(--brand2);color:var(--brand);font-size:13px;font-weight:700}
+.chip.acc{background:color-mix(in srgb,var(--acc) 20%,transparent);color:light-dark(#9a3a1d,#ffb39f)}
+.chip.ok{background:var(--okbg);color:var(--ok)}.chip.bad{background:var(--badbg);color:var(--bad)}
+.bar{height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--brand);border-radius:99px;transition:width .4s}
+.bar.acc>i{background:var(--acc)}
+.list{display:flex;flex-direction:column;gap:8px}
+.item{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line);cursor:pointer;text-align:start;width:100%}
+.item:hover{border-color:var(--brand)}
+.item.locked{opacity:.5;cursor:not-allowed}
+.ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--brand2);color:var(--brand);flex:none}
+.ico svg{width:22px;height:22px}
+.stat b{display:block;font-size:26px;line-height:1.1;font-family:Inter,sans-serif}
+.stat span{font-size:13px;color:var(--mute)}
+input[type=text],textarea,select{width:100%;min-height:48px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);font-size:17px}
+textarea{min-height:140px;resize:vertical}
+.opt{display:block;width:100%;text-align:start;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-size:17px;margin-bottom:8px}
+.opt:hover{border-color:var(--brand)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.say{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand2);color:var(--brand);cursor:pointer;flex:none}
+.say svg{width:22px;height:22px}
+.say.big{width:72px;height:72px}.say.big svg{width:34px;height:34px}
+.fb{border-radius:16px;padding:14px 16px;margin-top:12px}
+.fb.ok{background:var(--okbg)}.fb.bad{background:var(--badbg)}
+.fb h3{color:inherit}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;direction:ltr;min-height:56px;padding:8px;border-radius:14px;border:1.5px dashed var(--line);margin-bottom:10px}
+.tile{padding:9px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-family:Inter,sans-serif;font-size:17px}
+.nav{position:fixed;bottom:0;inset-inline:0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:20}
+.nav div{display:grid;grid-template-columns:repeat(5,1fr);max-width:760px;width:100%}
+.nav button{background:none;border:0;padding:8px 2px 10px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;color:var(--mute);cursor:pointer;min-height:60px}
+.nav button svg{width:24px;height:24px}
+.nav button.on{color:var(--brand);font-weight:700}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.back{background:none;border:0;color:var(--brand);font-weight:700;cursor:pointer;padding:10px 0;min-height:44px}
+.banner{padding:10px 14px;border-radius:14px;background:color-mix(in srgb,var(--warn) 14%,transparent);color:var(--ink);font-size:14px;margin-bottom:12px}
+.toast{position:fixed;top:calc(14px + env(safe-area-inset-top));inset-inline:16px;margin:auto;max-width:520px;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:14px;z-index:50;font-weight:700;text-align:center;animation:pop .3s}
+@keyframes pop{from{transform:translateY(-12px);opacity:0}}
+.chat{display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
+.msg{max-width:88%;padding:12px 14px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.msg.me{align-self:flex-start;background:var(--brand);color:#fff;border:0}
+.msg.ai{align-self:flex-end}
+:root .msg.me{color:light-dark(#fff,#062022)}
+.ex{padding:10px 12px;border-radius:12px;background:var(--brand2);margin:8px 0}
+.corr{border-inline-start:4px solid var(--acc);padding:8px 12px;margin-top:8px;background:color-mix(in srgb,var(--acc) 8%,transparent);border-radius:8px}
+.bars{display:flex;align-items:flex-end;gap:6px;height:140px;direction:rtl}
+.bars div{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end}
+.bars i{display:block;width:100%;max-width:34px;background:var(--brand);border-radius:8px 8px 3px 3px;min-height:3px}
+.bars i.today{background:var(--acc)}
+.bars span{font-size:12px;color:var(--mute)}
+.bars b{font-size:12px;font-family:Inter,sans-serif}
+.word{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.word:last-child{border:0}
+.ring{width:84px;height:84px;flex:none}
+.modal{position:fixed;inset:0;background:rgb(0 0 0/.45);display:grid;place-items:center;z-index:60;padding:16px}
+.modal .card{max-width:440px;width:100%}
+details summary{cursor:pointer;font-weight:700;color:var(--brand);min-height:40px;display:flex;align-items:center}
+.diff .miss{color:var(--bad);text-decoration:underline wavy}
+.diff .hit{color:var(--ok)}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;min-height:40px}
+.seg button.on{background:var(--brand);color:light-dark(#fff,#062022);border-color:var(--brand)}
+.hl{background:color-mix(in srgb,var(--acc) 25%,transparent);border-radius:4px;cursor:pointer}
+.reading{font-size:19px;line-height:1.8}
+.spin{display:inline-block;width:18px;height:18px;border:3px solid var(--line);border-top-color:var(--brand);border-radius:50%;animation:sp 1s linear infinite;vertical-align:middle}
+@keyframes sp{to{transform:rotate(360deg)}}
+.lvl-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+.lvl-tabs button{flex:none}
+</style>
+<main id="app">
+  <div class="card hero" style="margin-top:30px">
+    <h1>أستاذي</h1>
+    <p class="mute">مدرس الإنجليزي الشخصي — جاري تحميل حسابك وتقدّمك…</p>
+    <div class="bar" style="background:#ffffff33"><i style="width:35%;background:#fff"></i></div>
+  </div>
+</main>
+<nav class="nav" id="nav" hidden></nav>
+<script src="config.js"></script>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
